@@ -39,3 +39,13 @@
 
 # debug information files
 *.dwo
+
+bgp_simulator
+download
+unzip
+test_out
+*.bz2
+*.as-rel2.txt
+ribs.csv
+/output*.csv
+.DS_Store
